@@ -1,0 +1,4 @@
+IP,USERNAME,PASSWORD,ENABLE_PASSWORD
+192.168.1.10,admin,password123,enablepass123
+192.168.1.11,admin,password123,enablepass123
+192.168.1.12,admin,password123,enablepass123
